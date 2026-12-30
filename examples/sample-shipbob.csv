@@ -1,0 +1,8 @@
+Invoice ID,Invoice Date,Store Order ID,Tracking Number,Customer Name,Transaction Type,Description,Amount
+SB-2026-8841,2026-12-15,#1042,1Z999AA10123456784,Jane Doe,Fulfillment,First Pick,3.25
+SB-2026-8841,2026-12-15,#1042,1Z999AA10123456784,Jane Doe,Shipping,UPS Ground Postage,6.90
+SB-2026-8841,2026-12-15,#1042,1Z999AA10123456784,Jane Doe,Shipping,UPS Ground Postage,6.90
+SB-2026-8841,2026-12-15,#1043,1Z999AA10123456785,John Smith,Fulfillment,First Pick,4.15
+SB-2026-8841,2026-12-15,#1043,1Z999AA10123456785,John Smith,Surcharge,Address Correction Fee,18.00
+SB-2026-8841,2026-12-15,#1044,1Z999AA10123456786,Alex Rivera,Fulfillment,First Pick,3.25
+SB-2026-8841,2026-12-15,#1044,1Z999AA10123456786,Alex Rivera,Surcharge,Peak Season Demand Surcharge,24.50
